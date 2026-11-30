@@ -379,8 +379,8 @@ document.addEventListener('focusout',()=>{if(_pendingRender){_pendingRender=fals
 const courseList=()=>Object.entries(S.courses).map(([id,c])=>({id,...c})).sort((a,b)=>(a.examDate||'9999').localeCompare(b.examDate||'9999'));
 const C=id=>S.courses[id]||{name:'?',color:'#888'};
 const cvar=id=>`--c:${h(C(id).color||'#888')}`;
-function lessonsOf(cid){return Object.entries(S.lessons).filter(([,l])=>l.courseId===cid).map(([id,l])=>({id,...l})).sort((a,b)=>(a.n||0)-(b.n||0)||(a.date||'').localeCompare(b.date||''))}
-const inExam=l=>l.inExam!==false&&l.kind!=='group';
+function lessonsOf(cid){return Object.entries(S.lessons).filter(([,l])=>l.courseId===cid&&l.kind!=='summary').map(([id,l])=>({id,...l})).sort((a,b)=>(a.n||0)-(b.n||0)||(a.date||'').localeCompare(b.date||''))}
+const inExam=l=>l.inExam!==false&&l.kind!=='group'&&l.kind!=='summary';
 const examLessons=cid=>lessonsOf(cid).filter(inExam);
 const L=id=>S.lessons[id];
 const lvOf=(l,lv)=>(lv&&lv[l.id]?lv[l.id].level:l.level)||'todo';
@@ -658,6 +658,10 @@ function readingLi(r){r=String(r);
   if(r.startsWith('★'))return `<li class="rd-key"><span class="rd-tag">★ Fondamentale</span> ${linkify(r.replace(/^★\s*/,''))}</li>`;
   if(r.startsWith('✂'))return `<li class="rd-cut"><span class="rd-tag">✂ Esclusa dall'esame</span> <s>${linkify(r.replace(/^✂\s*/,''))}</s></li>`;
   return `<li>${linkify(r)}</li>`}
+function summaryBox(cid){
+  const ss=Object.entries(S.lessons).filter(([,l])=>l.courseId===cid&&l.kind==='summary');if(!ss.length)return '';
+  return `<div class="card" style="${cvar(cid)}"><h2>📐 Frameworks e teoria</h2><p class="small muted" style="margin-top:0">Solo modelli, definizioni e framework del corso, senza i casi.</p><div class="list">${ss.map(([id,l])=>{const nq=(S.qcache[cid]||[]).filter(q=>q.lessonId===id).length;return `<div class="li"><div class="t"><b>${h(l.title)}</b><div class="small muted">${h(l.desc||'')}${nq?' · '+nq+' domande':''}</div></div><div class="row"><button class="btn pri sm" data-a="read" data-id="${id}">Leggi</button>${nq?`<button class="btn sm" data-a="quiz-start" data-mode="lesson" data-id="${id}" data-cid="${cid}">Quiz</button>`:''}</div></div>`}).join('')}</div></div>`;
+}
 function wordBox(cid){
   const docs=Object.entries(S.materials).filter(([,m])=>m.courseId===cid&&m.kind==='word');
   if(!docs.length)return '';
@@ -696,7 +700,7 @@ function vCourse(cid){
    </div>
    ${c.examNotes?`<details class="fold" style="margin-top:8px"><summary>Note sull'esame e sul materiale</summary><p class="small" style="white-space:pre-line;margin:0">${h(c.examNotes)}</p></details>`:''}
   </div>`;
-  return `<div class="grid">${head}${wordBox(cid)}${bookBox(cid)}${courseBox(c,true)}</div>`;
+  return `<div class="grid">${head}${summaryBox(cid)}${wordBox(cid)}${bookBox(cid)}${courseBox(c,true)}</div>`;
 }
 function courseBox(c,inPage){
   const ls=lessonsOf(c.id),ex=ls.filter(inExam),st=ST();
