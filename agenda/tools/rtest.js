@@ -11,6 +11,6 @@ await p.goto('file:///home/user/gmlex/agenda/index.html');await p.waitForTimeout
 const qs=Object.values(store.quiz);
 await p.evaluate(id=>openReader(id),id);await p.waitForTimeout(500);
 const r=await p.evaluate(()=>({ch:document.querySelectorAll('details.ch').length,boxes:document.querySelectorAll('.box').length,tables:document.querySelectorAll('article table').length,bars:document.querySelectorAll('.bars .br').length}));console.log(id,JSON.stringify(r));
-let miss=0;for(const x of qs){await p.evaluate(x=>{document.querySelectorAll('mark.flash').forEach(m=>m.replaceWith(...m.childNodes));focusQuote(x.chapter,x.quote)},x);if(!(await p.$('mark.flash')))miss++}
-console.log('quotes not highlighted:',miss,'/',qs.length);
+let miss=0;for(const x of qs){await p.evaluate(x=>{document.querySelectorAll('mark.flash').forEach(m=>m.replaceWith(...m.childNodes));focusQuote(x.chapter,x.quote)},x);if(!(await p.$('mark.flash'))){miss++;console.log('MISS',x.chapter,JSON.stringify(x.quote))}}
+console.log('quotes not highlighted:',miss,'/',qs.length);if(process.env.SHOT){await p.evaluate(()=>{document.querySelectorAll('mark.flash').forEach(m=>m.replaceWith(...m.childNodes));document.querySelector('.overlay').scrollTop=0});await p.setViewportSize({width:1200,height:1400});await p.screenshot({path:process.env.SHOT})}
 if(process.argv[4])await p.screenshot({path:`${SP}/r-${id}.png`});console.log('errors',errs);await b.close()})();
