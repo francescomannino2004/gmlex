@@ -161,6 +161,10 @@ details.fold[open]>summary::before{transform:rotate(90deg)}
 .rd-toc a{display:block;color:var(--p-muted);text-decoration:none;padding:4px 0 4px 10px;border-left:2px solid var(--p-line)}
 .rd-toc a.cur{color:var(--p-accent);border-left-color:var(--p-accent);font-weight:600}
 @media (max-width:860px){.rd-layout{grid-template-columns:minmax(0,1fr)}.rd-toc{display:none}}
+.rd-layout.wide{grid-template-columns:minmax(0,1fr);max-width:none;padding-left:max(20px,3vw);padding-right:max(20px,3vw)}
+.rd-layout.wide article.notes{max-width:none}
+.rd-layout.wide article.notes figure{text-align:center}.rd-layout.wide article.notes figure img{max-width:min(100%,1000px)}
+.rd-layout.wide article.notes .thread ol{columns:2;column-gap:2.5em}@media (max-width:860px){.rd-layout.wide article.notes .thread ol{columns:1}}
 article.notes{font-family:var(--nf,var(--f-read));font-size:var(--ns,18px);line-height:1.68;max-width:var(--nw,68ch);min-width:0}
 article.notes p{margin:0 0 1em}
 article.notes .eyebrow{font-family:var(--f-ui);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--p-muted)}
@@ -986,7 +990,7 @@ function renderQZ(){
       ${q.type!=='open'&&QZ.choice!=null&&QZ.choice!==q.answer||q.type!=='open'&&a.sure===false?`<div id="qz-ai">${(q.ai&&q.ai[String(QZ.choice)])?`<div class="steps ai"><b>Spiegazione in italiano</b>${md(q.ai[String(QZ.choice)])}</div>`:`<button class="btn sm" data-a="qz-explain">Spiegamelo in italiano</button>`}</div>`:''}
       <div class="row">${q.chapter||q.quote?`<button class="btn sm" data-a="qz-reread">Rileggi questo punto della lezione</button>`:''}<span class="sp"></span><button class="btn pri" data-a="qz-next">${QZ.i<QZ.list.length-1?'Prossima':'Vedi i risultati'} <span class="kbd" style="color:inherit;border-color:currentColor">Invio</span></button></div></div>`;
   }
-  z.innerHTML=top+`<div class="qz-wrap">${segs}<div class="row small muted" style="margin-bottom:8px"><span>Domanda ${QZ.i+1} di ${QZ.list.length}</span>${l?`<span>· L${h(l.n)} ${h(l.title)}</span>`:''}${q.type==='num'?'<span class="chip warn">esercizio numerico</span>':q.type==='open'?'<span class="chip blue">domanda aperta</span>':''}<span class="sp"></span><button class="btn sm ${doubt?'pri':''}" data-a="qz-flag">${doubt?'Dubbio segnato':'Segna dubbio'}</button></div>
+  z.innerHTML=top+`<div class="qz-wrap">${segs}<div class="row small muted" style="margin-bottom:8px"><span>Domanda ${QZ.i+1} di ${QZ.list.length}</span>${l?`<span>· ${l.kind==='summary'?'':'L'+h(l.n)+' '}${h(l.title)}</span>`:''}${q.type==='num'?'<span class="chip warn">esercizio numerico</span>':q.type==='open'?'<span class="chip blue">domanda aperta</span>':''}<span class="sp"></span><button class="btn sm ${doubt?'pri':''}" data-a="qz-flag">${doubt?'Dubbio segnato':'Segna dubbio'}</button></div>
    <div class="qcard"><div class="qtext">${q.q}</div>${body}${fbHTML}</div></div>`;
   math(z);qzTick();
   const ta=$('#qz-open');if(ta&&!fb)ta.addEventListener('input',e=>QZ.text=e.target.value);
@@ -1084,7 +1088,7 @@ async function openReader(id,opt={}){
 function readerTop(){
   const l=RD.l;
   return `<div class="sheet-top"><div class="in wrap" style="max-width:1080px">
-   <button class="tool" data-a="rd-close">← Chiudi</button><div class="ttl">${h(C(l.courseId).short||'')} · L${h(l.n)} · ${h(l.title)}</div>
+   <button class="tool" data-a="rd-close">← Chiudi</button><div class="ttl">${h(C(l.courseId).short||'')} · ${l.kind==='summary'?'':'L'+h(l.n)+' · '}${h(l.title)}</div>
    ${RD.notes?`<button class="tool" data-a="rd-panel" data-k="toc">Indice</button>
    <button class="tool ${RD.hl?'on':''}" data-a="rd-hl" title="Seleziona testo per evidenziarlo">🖍 Evidenzia</button>
    <button class="tool" data-a="rd-panel" data-k="hls">Evidenziate</button>
@@ -1105,17 +1109,18 @@ function renderReader(){
   RD.hasCode=/class="code"/.test(n.chapters.map(c=>c.html).join(''));
   const ch=n.chapters||[];
   const art=`<article class="notes ${RD.hideOut?'hide-out':''}" id="rd-art">
-   <div class="eyebrow">${h(C(l.courseId).name)} · Lesson ${h(l.n)}${l.date?' · '+fmtD(l.date,{day:'numeric',month:'long',year:'numeric'}):''}</div>
+   <div class="eyebrow">${h(C(l.courseId).name)} · ${l.kind==='summary'?'Frameworks e teoria':'Lesson '+h(l.n)}${l.date?' · '+fmtD(l.date,{day:'numeric',month:'long',year:'numeric'}):''}</div>
    <h1>${h(n.title||l.title)}</h1>
    ${n.source==='transcript'||l.notes==='transcript'?'<div class="src-badge">Solo trascrizione · da aggiornare</div>':''}
    <section id="sec-intro">${n.intro||''}</section>
    ${n.message?`<div class="msg">${n.message}</div>`:''}
-   ${ch.length?`<div class="thread"><b>The thread</b><ol>${ch.map((c,i)=>`<li><a href="#" data-a="rd-goto" data-id="${h(c.id)}">${h(c.title)}</a>${(n.thread&&n.thread[i])?` <span>· ${h(n.thread[i])}</span>`:''}</li>`).join('')}</ol></div>`:''}
+   ${ch.length?`<div class="thread"><b>${RD&&RD.l&&RD.l.kind==='summary'?'Indice':'The thread'}</b><ol>${ch.map((c,i)=>`<li><a href="#" data-a="rd-goto" data-id="${h(c.id)}">${h(c.title)}</a>${(n.thread&&n.thread[i])?` <span>· ${h(n.thread[i])}</span>`:''}</li>`).join('')}</ol></div>`:''}
    ${ch.map((c,i)=>`<details class="ch" open id="ch-${h(c.id)}" data-ch="${h(c.id)}"><summary><span class="n">${i+1}</span><h2>${h(c.title)}</h2></summary><div class="chb">${(c.key&&c.key.length)?`<div class="inbreve"><div class="box-t">In short</div><ul>${c.key.map(k=>`<li>${k}</li>`).join('')}</ul></div>`:''}${c.html}</div></details>`).join('')}
    ${n.recap?`<section class="recap" id="sec-recap" data-ch="recap"><h2>Recap</h2>${n.recap}</section>`:''}
   </article>`;
   const toc=`<nav class="rd-toc" aria-label="Indice"><div class="eyebrow" style="font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--p-muted);margin-bottom:6px">INDICE</div><a href="#" data-a="rd-goto" data-id="intro">Intro</a>${ch.map((c,i)=>`<a href="#" data-a="rd-goto" data-id="${h(c.id)}" data-toc="${h(c.id)}">${i+1}. ${h(c.title)}</a>`).join('')}${n.recap?'<a href="#" data-a="rd-goto" data-id="recap">Recap</a>':''}</nav>`;
-  r.innerHTML=readerTop()+`<div class="rd-layout">${toc}${art}</div>`;
+  const wide=RD.l&&RD.l.kind==='summary';
+  r.innerHTML=readerTop()+(wide?`<div class="rd-layout wide">${art}</div>`:`<div class="rd-layout">${toc}${art}</div>`);
   const a=$('#rd-art');
   enhanceNotes(a);
   applyHighlights();
