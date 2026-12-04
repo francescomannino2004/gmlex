@@ -717,7 +717,7 @@ function vCourse(cid){
      <button class="btn pri sm" data-a="quiz-start" data-mode="course" data-cid="${cid}" ${qs&&qs.length?'':'disabled'}>Quiz sulla materia</button>
      <button class="btn sm" data-a="quiz-start" data-mode="review" data-cid="${cid}" ${due?'':'disabled'}>Da rivedere (${due})</button>
      <button class="btn sm" data-a="quiz-start" data-mode="mini" data-cid="${cid}" ${qs&&qs.length?'':'disabled'}>Mini-prova</button>
-     <button class="btn sm" data-a="quiz-start" data-mode="sim" data-cid="${cid}" ${qs&&qs.length?'':'disabled'}>Simulazione</button>
+     <button class="btn sm" data-a="quiz-start" data-mode="sim" data-cid="${cid}" ${qs&&qs.length?'':'disabled'}>Simulazione</button>${(qs||[]).some(q=>q.tf)?`<button class="btn sm" data-a="quiz-start" data-mode="tf" data-cid="${cid}">Vero / Falso</button>`:''}
      <button class="btn sm" data-a="cards-start" data-cid="${cid}">Flashcard</button>
      <button class="btn sm" data-a="mats" data-id="${cid}">Materiali (${mats.length})</button>
    </div>
@@ -905,7 +905,7 @@ function vQuiz(){
        <button class="btn sm" data-a="quiz-start" data-mode="review" data-cid="${c.id}" ${due?'':'disabled'}>Da rivedere (${due})</button>
        <button class="btn sm" data-a="quiz-start" data-mode="weak" data-cid="${c.id}" ${weak?'':'disabled'}>Punti deboli (${weak})</button>
        <button class="btn sm" data-a="quiz-start" data-mode="mini" data-cid="${c.id}">Mini-prova a tempo</button>
-       <button class="btn sm" data-a="quiz-start" data-mode="sim" data-cid="${c.id}">Simulazione d'esame</button></div>
+       <button class="btn sm" data-a="quiz-start" data-mode="sim" data-cid="${c.id}">Simulazione d'esame</button>${(S.qcache[c.id]||[]).some(q=>q.tf)?`<button class="btn sm" data-a="quiz-start" data-mode="tf" data-cid="${c.id}">Vero / Falso</button>`:''}</div>
      <details class="fold" data-fold="ql${c.id}" ${S.ui['ql'+c.id]?'open':''} style="margin-top:6px"><summary>Lezioni <span class="chip">${ls.length}</span></summary><div class="list">${ls.map(l=>{const s=lessonQuizState(l.id);return `<div class="li"><div class="t"><b>L${h(l.n)} · ${h(l.title)}</b><div class="small muted">${(qs||[]).filter(q=>q.lessonId===l.id).length} domande${s.answered?` · ${Math.round(s.acc*100)}% giuste`:''}</div></div><span class="st s${s.status}">${QST[s.status]}</span><button class="btn sm" data-a="quiz-start" data-mode="lesson" data-cid="${c.id}" data-id="${l.id}">Allena</button></div>`}).join('')}</div></details>`
      :`<p class="small muted" style="margin:10px 0 0">${qs?'Ancora nessuna domanda: le aggiungo quando scrivo gli appunti delle lezioni.':''}</p>`}
     </div>`}).join('');
@@ -929,7 +929,10 @@ function questionsFor(mode,cid,lessonId,ids){
     case 'today':return shuffle(allQs().filter(q=>st(q.id).wrongDay===t));
     case 'retry':return ids.map(id=>allQs().find(q=>q.id===id)).filter(Boolean);
     case 'mini':return shuffle(pool.filter(q=>q.type!=='open')).slice(0,10);
-    case 'sim':{const c=C(cid);return shuffle(pool).slice(0,c.examQuestions||20)}
+    case 'tf':return shuffle(pool.filter(q=>q.tf)).slice(0,20);
+    case 'sim':{const c=C(cid);
+      if(c.examSections&&c.examSections.length){const used=new Set();return c.examSections.flatMap(sec=>{const f={tf:q=>q.tf,short:q=>q.short,essay:q=>q.essay,mc:q=>q.type!=='open'&&!q.tf,open:q=>q.type==='open'}[sec.kind]||(()=>true);const pick=shuffle(pool.filter(q=>f(q)&&!used.has(q.id))).slice(0,sec.n);pick.forEach(q=>used.add(q.id));return pick})}
+      return shuffle(pool.filter(q=>!q.tf&&!q.short&&!q.essay)).slice(0,c.examQuestions||20)}
     default:return shuffle(pool).slice(0,20);
   }
 }
@@ -945,7 +948,7 @@ async function startQuiz(mode,cid,lessonId,ids){
   clearInterval(QZ.tick);QZ.tick=setInterval(qzTick,1000);
   renderQZ();
 }
-const MODE_LBL={lesson:'Per lezione',course:'Tutta la materia',review:'Da rivedere',weak:'Punti deboli',mini:'Mini-prova a tempo',sim:"Simulazione d'esame",today:'Errori di oggi',retry:'Rifai quelle da rivedere'};
+const MODE_LBL={lesson:'Per lezione',course:'Tutta la materia',review:'Da rivedere',weak:'Punti deboli',mini:'Mini-prova a tempo',sim:"Simulazione d'esame",tf:'Vero / Falso',today:'Errori di oggi',retry:'Rifai quelle da rivedere'};
 function qzTick(){if(!QZ||QZ.stage==='end')return;const el=$('#qz-timer');
   if(QZ.limit){const left=QZ.limit-(Date.now()-QZ.t0)/1000;if(el){el.textContent=fmtSec(left);el.classList.toggle('low',left<120)}if(left<=0)finishQuiz()}
   else if(QZ.perQ){const left=QZ.perQ-(Date.now()-QZ.qt0)/1000;if(el){el.textContent=fmtSec(left);el.classList.toggle('low',left<10)}if(left<=0){commit('skip');nextQ()}}
