@@ -1,0 +1,1347 @@
+[
+ {
+  "id": "cvis-01-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-01",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Solow's growth model ignores technology and explains growth only through capital and labour.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Technology is central in Solow's model: the residual (TFP growth) explains most of growth. What Solow assumes is that its growth is exogenous; Romer then makes it endogenous.</p>",
+  "chapter": "c8",
+  "quote": "Two traps First, do not say that Solow ignores technology: it is central in his model, but its growth is exogenous."
+ },
+ {
+  "id": "cvis-01-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-01",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: According to Dosi, the direction of innovation is essentially determined by demand-pull: firms innovate where market prices signal unmet needs.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Dosi rejects both demand-pull and technology-push: the direction emerges from selection, learning and feedback within technological paradigms, which determine what engineers can see and improve.</p>",
+  "chapter": "c8",
+  "quote": "Second, do not present Dosi as a supporter of demand-pull or technology-push; his point is that neither is sufficient and that direction emerges from selection, learning and feedback."
+ },
+ {
+  "id": "cvis-01-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-01",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In Schumpeter's view the entrepreneur is a function distinct from the inventor and from the capitalist.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: the inventor produces ideas, the capitalist funds and bears financial risk, and the entrepreneur carries out new combinations and earns a temporary entrepreneurial profit.</p>",
+  "chapter": "c3",
+  "quote": "The entrepreneur and entrepreneurial profit The entrepreneur is the agent who carries out new combinations, a function distinct from the inventor's and the capitalist's."
+ },
+ {
+  "id": "cvis-01-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-01",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: An invention becomes an innovation only when it is commercialized and adopted.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: discoveries belong to science, inventions to technology, innovations to business; corporate R&D and venturing exist to manage this passage, where most technologies fail.</p>",
+  "chapter": "c7",
+  "quote": "The quotation captures the difference: an invention becomes an innovation only when it is commercialized and adopted."
+ },
+ {
+  "id": "cvis-02-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-02",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Superinnovation refers to the convergence of computing power, data and algorithms that produces the current AI revolution.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: the three forces reinforce each other (algorithms need data and compute; data become valuable through algorithms), and their convergence opens a new paradigm across industries.</p>",
+  "chapter": "c1",
+  "quote": "Definition · Superinnovation The convergence of three forces, (A) computing power, (B) big and small data, and (C) predictive and generative algorithms, whose combination produces the current AI revolution and its spread across industries."
+ },
+ {
+  "id": "cvis-02-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-02",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Metcalfe's law states that computing power doubles roughly every two years.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>That is Moore's law (chip density). Metcalfe's law concerns network value, proportional to the square of connected users.</p>",
+  "chapter": "c7",
+  "quote": "Traps Metcalfe's law concerns network value (proportional to the square of users), not chip density, which is Moore's law."
+ },
+ {
+  "id": "cvis-02-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-02",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In generative AI, a pioneering model's advantage tends to be temporary, so competition shifts to cost, distribution, ecosystems, trust and business models.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: this is Schumpeterian imitation; pioneers earn temporary profits but imitators follow quickly, so differentiation moves beyond having a model.</p>",
+  "chapter": "c4",
+  "quote": "Competition shifts from having a model to differentiating through cost, distribution, ecosystems, trust and business models."
+ },
+ {
+  "id": "cvis-02-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-02",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: As AI moves from generating content to agents acting on behalf of users, trust becomes less relevant for adoption.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>The opposite: trust returns in a new form with agentic AI and becomes the condition for adoption when machines act for users.</p>",
+  "chapter": "c3",
+  "quote": "Trust returns, in a new form, with agentic AI."
+ },
+ {
+  "id": "cvis-03-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-03",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Pfizer built its leadership mainly on in-house drug discovery, while Merck relied on acquisitions and licensing.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>It is the reverse: Pfizer was 'a hunter, not a gatherer', obtaining key drugs through mergers and licensing and exploiting them with superior marketing; Merck was the science-led discoverer.</p>",
+  "chapter": "c5",
+  "quote": "It grew mainly through mergers, hence its label: a hunter, not a gatherer, of new drugs."
+ },
+ {
+  "id": "cvis-03-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-03",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Even a firm that buys most of its innovation needs internal scientific capability to evaluate and absorb external science.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: internal research is a ticket to external knowledge (absorptive capacity); a firm that stops research may no longer tell a good external project from a bad one.</p>",
+  "chapter": "c4",
+  "quote": "Why it matters · Internal research as a ticket to external knowledge Merck argued that an alliance needs a parallel internal scientific capability to evaluate and build on the partner's expertise."
+ },
+ {
+  "id": "cvis-03-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-03",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The shift to the molecular and systemic biology paradigm in pharma was led mainly by large incumbent pharmaceutical companies.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>New paradigms were explored largely by biotech entrants and universities; incumbents increasingly specialised in development, regulation and commercialisation (division of innovative labour).</p>",
+  "chapter": "c3",
+  "quote": "In Lesson 1's language, the paradigm was shifting from chemistry to molecular biology, explored mainly by small new firms."
+ },
+ {
+  "id": "cvis-03-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-03",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In pharma, trial design is a commercial as well as a scientific decision, because the approved claims define the market.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: Lipitor overtook Zocor thanks to its positioning, leading Merck to conclude that 'the label is the product', so R&D and marketing must be integrated.</p>",
+  "chapter": "c4",
+  "quote": "A senior Merck executive concluded in 2004: in the past, the molecule was the product, but now the label is the product."
+ },
+ {
+  "id": "cvis-04-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-04",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The Wii won its generation because it offered more computing power and better graphics than the PlayStation 3 and Xbox 360.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>False: Nintendo changed the dimension of performance, from graphics and power to ease of use, physical interaction and social play, reaching non-gamers with accessible technology.</p>",
+  "chapter": "c7",
+  "quote": "Nintendo changed the dimension of performance itself, from graphics and computing power to ease of use, physical interaction and social play."
+ },
+ {
+  "id": "cvis-04-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-04",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: A dominant design is not necessarily the technically best design, but the one the market accepts as the standard.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: it bundles features (often including the business model) in a way users, complementors and other stakeholders accept, and it can be identified only ex post.</p>",
+  "chapter": "c1",
+  "quote": "It is not necessarily the technically best design, but the one the market accepts as the standard."
+ },
+ {
+  "id": "cvis-04-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-04",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In the Abernathy-Utterback model, process innovation is highest in the fluid phase, before a dominant design emerges.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>In the fluid phase product innovation is highest; process innovation rises, crosses product innovation near the dominant design and peaks in the transitional phase.</p>",
+  "chapter": "c2",
+  "quote": "Product innovation starts highest in the fluid phase and falls, flattening low in the specific phase."
+ },
+ {
+  "id": "cvis-04-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-04",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In videogames, backward compatibility helped Sony carry its installed base and complementors from one console generation to the next.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: the PS2 was backward-compatible with the original PlayStation, while Nintendo's non-compatible Super NES reset its own main asset.</p>",
+  "chapter": "c4",
+  "quote": "PlayStation 2 launched at $299, about $100 below its initial cost, and was backward-compatible with the original."
+ },
+ {
+  "id": "cvis-05-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-05",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Moore's chasm lies between innovators and early adopters.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>The chasm lies between early adopters (visionaries) and the early majority (pragmatists), who want a complete, evolutionary solution and peer references.</p>",
+  "chapter": "c7",
+  "quote": "The chasm is between early adopters (visionaries) and early majority (pragmatists), not elsewhere."
+ },
+ {
+  "id": "cvis-05-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-05",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Lead users come before innovators on the adoption curve and need not become entrepreneurs.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: they face today needs the market will face later, build custom solutions for themselves before a standard product exists and often share them freely.</p>",
+  "chapter": "c7",
+  "quote": "Lead users come before innovators and need not become entrepreneurs."
+ },
+ {
+  "id": "cvis-05-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-05",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Foster's S-curve plots a technology's performance against calendar time.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>The horizontal axis is cumulative development effort, not time: the slope is the return on extra R&D, which falls near physical limits.</p>",
+  "chapter": "c7",
+  "quote": "Foster's S-curve has cumulative effort, not time, on the x-axis."
+ },
+ {
+  "id": "cvis-05-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-05",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The early history of the car shows that the winner of a radical innovation is not necessarily the first mover, but the firm whose design best fits demand.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: GM overtook Ford by fitting demand better; in Clark's terms, a radical innovation becomes dominant when its form fits the context.</p>",
+  "chapter": "c7",
+  "quote": "The 1886–1927 story shows the winner was decided by production and market fit, not by being first, and that a follower like GM overtook the leader by fitting demand better."
+ },
+ {
+  "id": "cvis-06-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-06",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Kodak failed mainly because it did not see digital imaging coming and under-invested in the technology.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Kodak invented the first digital sensor and invested heavily; it was a case of business-model and organizational inertia, not technological blindness.</p>",
+  "chapter": "c5",
+  "quote": "Kodak is a case of business-model and organizational inertia, not technological blindness."
+ },
+ {
+  "id": "cvis-06-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-06",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Kodak's traditional business followed a razor-blade model: cheap cameras and profits on film, paper, chemicals and processing.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: the model generated recurring revenue but made Kodak judge every new product by whether it drove consumables, which digital eliminated.</p>",
+  "chapter": "c1",
+  "quote": "Definition · Razor-blade model The durable product (camera, razor) is sold cheaply to build an installed base; profits come from repeated sales of a complementary consumable (film, paper and chemicals; blades)."
+ },
+ {
+  "id": "cvis-06-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-06",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The digital revolution destroyed all of Kodak's capabilities, leaving no profitable use for its know-how.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Disruption destroyed the business model, not every capability: post-bankruptcy Kodak redeployed chemistry and materials know-how into new profit pools such as industrial print.</p>",
+  "chapter": "c8",
+  "quote": "Do not say digital destroyed all of Kodak's capabilities."
+ },
+ {
+  "id": "cvis-06-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-06",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: An architectural innovation can defeat incumbents even when the individual components of the new technology look familiar.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct (Henderson and Clark): it changes how components link into a system, while the incumbent's knowledge, information channels and organization mirror the old architecture.</p>",
+  "chapter": "c5",
+  "quote": "Architectural innovation The capability layer uses Henderson and Clark's architectural innovation : an innovation that changes how components link into a system."
+ },
+ {
+  "id": "cvis-09-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-09",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Like the videogame generations, SNAM's energy transition is a competence-enhancing discontinuity that reinforces its existing know-how.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Videogame generations were competence-enhancing; SNAM's transition, like Kodak's, destroys competences, because the new system is decentralised, demand-side and modular.</p>",
+  "chapter": "c8",
+  "quote": "The takeaways he stressed Unlike video games, whose generations were competence-enhancing, SNAM's transition resembles Kodak's and pharma's move from chemistry to biotech: it destroys competences."
+ },
+ {
+  "id": "cvis-09-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-09",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The traditional energy infrastructure is centralised and supply-side, while the new one is decentralised, demand-side and modular.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: different logics need different competences, which is why exploring the new paradigm requires separate organisational units.</p>",
+  "chapter": "c8",
+  "quote": "The traditional one is centralised, supply-side and built over decades; the new one is decentralised, demand-side, modular and peripheral."
+ },
+ {
+  "id": "cvis-09-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-09",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Corporate venturing means investing in companies or businesses that can help foster innovation, diversifying the risk.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: it is the 'buy the future' vehicle, whereas corporate development 'makes' the future in a structurally separate internal unit.</p>",
+  "chapter": "c7",
+  "quote": "Corporate venturing: buying the future Definition · Corporate venturing Investing in companies or businesses so that they can help foster innovation, diversifying the risk."
+ },
+ {
+  "id": "cvis-09-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-09",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: For SNAM, being a regulated operator is purely an advantage, since it guarantees a monopoly and freedom on prices.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Neither purely: regulation gives direction and preserves the monopoly, but SNAM does not set prices, bears decisions with heavy social implications and becomes bureaucratic.</p>",
+  "chapter": "c8",
+  "quote": "Regulation gives a frame and direction (the government's call made clear hydrogen was no longer the priority), and the firm stays a monopolist."
+ },
+ {
+  "id": "cvis-11-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-11",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Barnes & Noble lost the online race to Amazon because it had no remote-selling capabilities.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>It even had remote-selling capabilities; it lost because it did not reconfigure incentives and assets, seeing the internet through its store-based model.</p>",
+  "chapter": "c8",
+  "quote": "Barnes & Noble even had remote-selling capabilities, yet lost because it did not reconfigure."
+ },
+ {
+  "id": "cvis-11-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-11",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: For Amazon's entry into books, supply was the scarce resource, and the wholesaler Ingram solved it.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: Ingram, a dominant but declining wholesaler, welcomed the new channel, which also made it Amazon's Achilles' heel that Barnes & Noble failed to attack.</p>",
+  "chapter": "c8",
+  "quote": "\"What would you ask Bezos before funding him?\" (as a cynical VC; \"simpler\") \"Where are you going to get the books?\" Supply is the scarce resource."
+ },
+ {
+  "id": "cvis-11-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-11",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Bezos's real target was the internet; books were only the vehicle to enter it.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: books offered no dominant gorilla, a huge catalogue of standardized products and an inefficient chain, a base to expand into other categories.</p>",
+  "chapter": "c8",
+  "quote": "\"How could Bezos envision getting into this mess, and why books?\" His target was the internet (over 2,000% a year); books were the vehicle."
+ },
+ {
+  "id": "cvis-11-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-11",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Setting up a separate online unit was sufficient for Barnes & Noble to become ambidextrous.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>A separate unit alone is not enough: capabilities are sticky, and B&N's unit was not pushed because of cannibalization and store bonuses. Ambidexterity needs senior-level integration and reconfiguration.</p>",
+  "chapter": "c8",
+  "quote": "Exam angle · The conclusion he stressed Capabilities are sticky; a separate unit alone is not enough; incumbents need dynamic capabilities (sensing, seizing, especially reconfiguring incentives and assets) and agility."
+ },
+ {
+  "id": "cvis-13-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-13",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Red Bull entered the US because the beverage market was highly attractive in five-forces terms.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>The market was not attractive at all (large, slow-growing, dominated by a few giants); Red Bull won with a coherent niche mix and concentration of force.</p>",
+  "chapter": "c2",
+  "quote": "A terrible market for a newcomer Red Bull chose California as its US beachhead in 1997, entering one of the least attractive markets imaginable."
+ },
+ {
+  "id": "cvis-13-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-13",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Red Bull's disastrous early taste test was misleading because it did not reproduce the real occasion of use.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: Red Bull was drunk as a mixer in clubs but was tasted alone; a test is valid only if it replicates real use, and tests are information, not proof.</p>",
+  "chapter": "c8",
+  "quote": "The test did not reproduce real use: Red Bull is a mixer drunk with vodka or whisky in clubs, but was tasted alone."
+ },
+ {
+  "id": "cvis-13-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-13",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Price wars are an effective way for a market leader to drive challengers out.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Price wars seldom drive others out and are normally lose-lose: everyone believes it has deeper pockets, and only the consumer wins.</p>",
+  "chapter": "c8",
+  "quote": "Price wars Seldom effective in driving others out."
+ },
+ {
+  "id": "cvis-13-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-13",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Coca-Cola struggled to manage an energy-drink brand partly because of priority: when the core fight heats up, resources go back to the core.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: the small new segment always loses the resource battle with the core (the fight with Pepsi), unless it is structurally protected.</p>",
+  "chapter": "c8",
+  "quote": "Priority: when the core fight heats up, resources go back to the core."
+ },
+ {
+  "id": "cvis-14-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-14",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The Tesla Roadster was a commercial success that allowed Tesla to cross the chasm.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>It was a marketing success and a commercial disaster; it changed perceptions of EVs. The chasm was crossed by the Model 3, competitive on price and performance.</p>",
+  "chapter": "c6",
+  "quote": "The Roadster was a marketing success and a commercial disaster, not simply one or the other."
+ },
+ {
+  "id": "cvis-14-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-14",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Tesla open-sourced its patents mainly to become the dominant design, bringing other players onto its technology.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: the more players adopt your standard, the fewer build a closed alternative; crowdsourcing ideas was secondary.</p>",
+  "chapter": "c4",
+  "quote": "Crowdsourcing intelligence is part of it, but the important reason is that Musk wants Tesla to become the dominant design."
+ },
+ {
+  "id": "cvis-14-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-14",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Over-the-air software updates were critical to Tesla's business model because they remove the need for dealers to upgrade or service the car.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: OTA keeps direct sales consistent with service, so each element of the model supports the others and the model is hard to copy piece by piece.</p>",
+  "chapter": "c7",
+  "quote": "OTA means the car never needs a dealer, keeping the model consistent and enabling service without dealerships."
+ },
+ {
+  "id": "cvis-14-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-14",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Tesla's market value exceeding that of the traditional US carmakers combined was justified by its current earnings.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>No number in the accounts justified it: the valuation was 100% expectation that Tesla would set the dominant design of a much larger, electric and data-driven business.</p>",
+  "chapter": "c2",
+  "quote": "The answer he wanted was that the valuation is 100% expectation: there is no number in the current accounts that justifies it."
+ },
+ {
+  "id": "cvis-16-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-16",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In the 2004 renegotiation, Pixar needed Disney more than Disney needed Pixar.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>The reverse: Pixar generated a large share of Disney's studio profits and had alternatives, while Disney had no viable alternative, so renewal was a zero-sum game Disney could not win.</p>",
+  "chapter": "c8",
+  "quote": "Disney needed Pixar more than Pixar needed Disney."
+ },
+ {
+  "id": "cvis-16-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-16",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Disney's attempt to make computer-animated films internally failed for reasons similar to Kodak's: the mainstream resisted a unit it did not understand.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: Pixar's fusion of technology and creativity took years to build and tacit capabilities cannot be built by decree, so 'make' failed.</p>",
+  "chapter": "c8",
+  "quote": "Yes, and failed as Kodak did: the mainstream resists a unit spending on what it does not understand, and Pixar's tech-creative fusion took ten years."
+ },
+ {
+  "id": "cvis-16-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-16",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: According to the course, most large acquisitions fail mainly because of people (ego, overconfidence) and cultural integration, not because of the numbers.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: the first reason is falling in love with the deal and believing you can run the target better; the second is integrating two strong cultures.</p>",
+  "chapter": "c8",
+  "quote": "People, not numbers: ego, overconfidence, love of the deal, believing the target is run by morons; then poor cultural integration."
+ },
+ {
+  "id": "cvis-16-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-16",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The Pixar acquisition worked because Disney absorbed Pixar into Disney Feature Animation and imposed its processes.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>It worked because Disney chose to work with Pixar, not absorb it: separate campus, own culture and incentives, and Catmull leading both studios.</p>",
+  "chapter": "c8",
+  "quote": "So acquisition was the only viable path, and it worked because Disney chose to work with Pixar, not absorb it."
+ },
+ {
+  "id": "cvis-17-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-17",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: LEGO's 1999–2004 'fix' succeeded because it focused on cost cuts, job rotation and more licensing.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>It failed: it was an activity-based, internally focused plan with no focus on the core brick; cost saving alone does not save a company.</p>",
+  "chapter": "c7",
+  "quote": "Exam angle · Assessing 1993–2004 Both periods share the same flaw: an activity-based, internally focused plan answering external threats, with no focus on the core brick where LEGO had its advantage."
+ },
+ {
+  "id": "cvis-17-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-17",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In a turnaround like LEGO's, the company should first manage for cash, then for value, then for growth.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: survive first (cash, command and control), then recover (processes, priorities), then grow (invest, coaching leadership).</p>",
+  "chapter": "c7",
+  "quote": "Manage for cash, then value, then growth, moving from command and control to coaching."
+ },
+ {
+  "id": "cvis-17-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-17",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: A company enjoying high profits and little competition tends to see its costs rise and its innovation fall.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: people are not used to solving problems, so when the market turns the firm reacts with unfocused activity, as LEGO did.</p>",
+  "chapter": "c7",
+  "quote": "Costs rise, efficiency falls and, most of all, innovation falls because people are not used to solving problems (Gillette)."
+ },
+ {
+  "id": "cvis-17-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-17",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Licensing popular characters is a low-risk way for a toy maker to build its own lasting capability.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Licensing brings short product life, dependence on the licensor, costly royalties and inventory risk, and it is not your own capability.</p>",
+  "chapter": "c7",
+  "quote": "Short product life, dependence on the licensor, not your capability, royalties, inventory risk."
+ },
+ {
+  "id": "cvis-18-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-18",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: After the acquisition, Facebook could freely merge WhatsApp users' data into its advertising model.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Privacy rules required each user's consent and the EU approval came with a no-data-combination promise, so the hoped-for synergy was blocked.</p>",
+  "chapter": "c8",
+  "quote": "Privacy: each user must consent (FTC explicit consent; EU approval with a no-data-combination promise), impossible for a billion people, given Facebook's poor record."
+ },
+ {
+  "id": "cvis-18-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-18",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: For network effects to yield a sustainable advantage, there must be switching costs and limited multi-homing.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: a large user base with no switching costs and users on several platforms is a fragile advantage.</p>",
+  "chapter": "c7",
+  "quote": "For it to be sustainable, there must be switching costs and limited multi-homing."
+ },
+ {
+  "id": "cvis-18-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-18",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The course's verdict is that the WhatsApp acquisition was clearly justified both strategically and financially.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>The balanced verdict is 'it depends': strategically right (aggressive and defensive, control of the market created) but financially not justified by any payback logic.</p>",
+  "chapter": "c8",
+  "quote": "It depends: strategically yes, financially not justified; sustainable advantage needs direct and indirect network effects (B2B), switching costs and limited multi-homing."
+ },
+ {
+  "id": "cvis-18-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-18",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Facebook's informal, founder-to-founder acquisition of Instagram just before its IPO was problematic because a large acquisition is a material event that must be disclosed to everyone at once.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: public companies live on transparency, and selective or late disclosure exposes insiders to insider-trading charges.</p>",
+  "chapter": "c8",
+  "quote": "A $1bn acquisition is a material event to disclose; public companies live on transparency, and selective disclosure risks insider trading."
+ },
+ {
+  "id": "cvis-20-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-20",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The Swiss mechanical watch industry recovered by racing to match quartz on precision.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Racing on precision failed: late gains on a legacy technology only delay its demise. Recovery came from redefining meaning (craft, luxury, identity) and the market.</p>",
+  "chapter": "c7",
+  "quote": "Late gains on a legacy technology only delay its demise; the Swiss competed where the new technology was unbeatable."
+ },
+ {
+  "id": "cvis-20-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-20",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In the reemergence of mechanical watches, meaning came first, market second and R&D third.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: investing in innovation before the market valued the legacy technology again would have been premature.</p>",
+  "chapter": "c7",
+  "quote": "Investing in innovation before the market valued it would have been premature."
+ },
+ {
+  "id": "cvis-20-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-20",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: The reemergence of Swiss mechanical watches is a case of resource partitioning, with small firms filling gaps left by large ones.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>No: the Swiss incumbents reclaimed their own segments and pushed quartz out of the high end, a former reference point reacting to a technological shock.</p>",
+  "chapter": "c7",
+  "quote": "In partitioning small firms fill gaps left by large ones; the Swiss reclaimed their own segments and pushed quartz out of the high end."
+ },
+ {
+  "id": "cvis-20-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-20",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Unlike retrenchment, technology reemergence brings industry-wide growth, new entrants and renewed R&D.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: retrenchment is survival in a niche on residual demand; reemergence starts there but creates new demand across a whole community of firms.</p>",
+  "chapter": "c7",
+  "quote": "Reemergence starts there but brings industry-wide growth, new entrants, expanding customer segments and renewed R&D: demand creation, not residual demand."
+ },
+ {
+  "id": "cvis-fw-tf01",
+  "courseId": "cvis",
+  "lessonId": "cvis-fw",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Ambidexterity means diversifying into unrelated businesses to spread risk.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>Ambidexterity is the ability to exploit existing businesses and explore new ones simultaneously, with separate units integrated at the top; it is not diversification nor a full spin-off.</p>",
+  "chapter": "c8",
+  "quote": "Exam angle · Traps Ambidexterity is not diversification and not a full spin-off without integration."
+ },
+ {
+  "id": "cvis-fw-tf02",
+  "courseId": "cvis",
+  "lessonId": "cvis-fw",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Core rigidities are not different from core competences: they are the same roots seen after the environment has changed.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct (Leonard-Barton): skills, systems, routines and values that made a firm successful become sources of inertia when the context shifts.</p>",
+  "chapter": "c7",
+  "quote": "Leonard-Barton's point is that core rigidities are not different from core competences: they are the same roots seen after the environment has changed."
+ },
+ {
+  "id": "cvis-fw-tf03",
+  "courseId": "cvis",
+  "lessonId": "cvis-fw",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: In Christensen's model, a disruptive technology starts out superior to the incumbent's on the performance mainstream customers value.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "<p>It starts below what mainstream customers need, improves until it is good enough, then wins on cost or convenience while incumbents overshoot.</p>",
+  "chapter": "c7",
+  "quote": "Incumbents' sustaining innovation (navy) improves faster than needs and overshoots it; the disruptive technology (orange) starts below the band but improves until it is good enough, then wins on cost or convenience."
+ },
+ {
+  "id": "cvis-fw-tf04",
+  "courseId": "cvis",
+  "lessonId": "cvis-fw",
+  "tf": true,
+  "type": "mc",
+  "q": "<p>True or false: Companies do not die of starvation but of indigestion: they fail because they try to do too much.</p>",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "explanation": "<p>Correct: the course stresses focus; work today's opportunity to the bone while keeping part of the company on the future (ambidexterity).</p>",
+  "chapter": "c8",
+  "quote": "Remember · Indigestion, not starvation Companies do not die of starvation, companies die of indigestion: they fail because they try to do too much."
+ },
+ {
+  "id": "cvis-06-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-06",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is a core rigidity? Give an example.</p>",
+  "model": "<p>A core rigidity is a core competence (skills, systems, routines, values) that no longer fits once the environment changes: as Leonard-Barton puts it, the same roots seen after the context has shifted. The more successful a capability was, the harder it is to change, because skills, cognition and organisation all resist. Example: Kodak's chemical know-how, razor-blade model and photo-finishing control were strengths with film and became rigidities with digital imaging.</p>",
+  "chapter": "c7",
+  "quote": "The identical trees make the point: core rigidities are not different from core competences; they are the same roots seen after the environment has changed."
+ },
+ {
+  "id": "cvis-04-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-04",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is a dominant design, and why is it not necessarily the best technology?</p>",
+  "model": "<p>A dominant design (product standard) is the architecture adopted by most producers, on which the industry then focuses its efforts; it can be identified only ex post. It wins because it bundles attributes that users, complementors and other stakeholders accept, often including the business model, not because it is technically superior. Example: the NES architecture (console, cartridges, subsidised hardware, royalties) set the videogame standard.</p>",
+  "chapter": "c1",
+  "quote": "It is not necessarily the technically best design, but the one the market accepts as the standard."
+ },
+ {
+  "id": "cvis-05-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-05",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is the chasm, and how can a firm cross it?</p>",
+  "model": "<p>The chasm (Moore) is the gap between early adopters (visionaries) and the early majority (pragmatists): the visionary market is saturated but the mainstream is not yet ready to buy. Pragmatists want a complete, evolutionary solution and peer references, so success with visionaries does not convince them. The firm should target one pragmatist niche with an urgent problem, deliver the whole product and use it as a beachhead. Example: Tesla crossed with the Model 3, competitive on price and performance.</p>",
+  "chapter": "c4",
+  "quote": "Definition · The chasm (Moore) You are in the chasm when the visionary market is saturated, but the mainstream market is not yet ready to buy."
+ },
+ {
+  "id": "cvis-05-s02",
+  "courseId": "cvis",
+  "lessonId": "cvis-05",
+  "short": true,
+  "type": "open",
+  "q": "<p>Who are lead users, and how can a company use them?</p>",
+  "model": "<p>Lead users (von Hippel) face today needs the market will face later, have strong incentives to innovate and often share their solutions without becoming entrepreneurs; they sit before the innovators on the adoption curve. They innovate because need information is sticky with users. Firms tap them through the lead-user process (identify trends, find lead users also in analogous fields, co-develop in workshops) or with toolkits for user innovation.</p>",
+  "chapter": "c6",
+  "quote": "Definition · Lead users Lead users (1) anticipate a market need, facing today needs the general market will face later; (2) have a strong incentive to innovate, because they expect high benefits from a solution; (3) do not necessarily have an incentive to become entrepreneurs, so they often share solutions rather than commercialise them."
+ },
+ {
+  "id": "cvis-11-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-11",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is organisational ambidexterity (O'Reilly and Tushman, 2008)?</p>",
+  "model": "<p>It is the ability of an organisation to simultaneously exploit its existing businesses and explore new technologies and markets. In its structural form, exploratory and exploitative units are kept separate, with their own processes and cultures, but integrated at the top through a shared vision, a senior team and common-fate incentives. It is a dynamic capability of senior management, not merely a structure. Barnes & Noble's separate online unit lacked this integration and reconfiguration.</p>",
+  "chapter": "c5",
+  "quote": "Definition · Ambidexterity The capability to pursue exploitation (master the present) and exploration (pre-empt the future) simultaneously."
+ },
+ {
+  "id": "cvis-11-s02",
+  "courseId": "cvis",
+  "lessonId": "cvis-11",
+  "short": true,
+  "type": "open",
+  "q": "<p>What are dynamic capabilities, and why are they needed?</p>",
+  "model": "<p>Dynamic capabilities (Teece, Pisano and Shuen) are the firm's ability to integrate, build and reconfigure internal and external competences to address rapidly changing environments. They work through sensing, seizing and, hardest, reconfiguring assets, structures and incentives. A firm cannot move horizontally from old to new functional competences; it must pass through this higher-order level. Barnes & Noble had remote-selling skills but failed to reconfigure them against Amazon.</p>",
+  "chapter": "c6",
+  "quote": "Definition · Dynamic capabilities The firm's ability to integrate, build and reconfigure internal and external competences to address rapidly changing environments (Teece, Pisano and Shuen, 1997, p."
+ },
+ {
+  "id": "cvis-02-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-02",
+  "short": true,
+  "type": "open",
+  "q": "<p>What does the course mean by 'superinnovation'?</p>",
+  "model": "<p>Superinnovation is the convergence of three forces, computing power, big and small data, and predictive and generative algorithms, which together produce the current AI revolution. Each force has its own trajectory, and they reinforce each other: algorithms need data and compute, and data become valuable only through algorithms. Its applications reach traditional sectors such as credit, mobility and operations, so no incumbent is safe.</p>",
+  "chapter": "c1",
+  "quote": "Definition · Superinnovation The convergence of three forces, (A) computing power, (B) big and small data, and (C) predictive and generative algorithms, whose combination produces the current AI revolution and its spread across industries."
+ },
+ {
+  "id": "cvis-05-s03",
+  "courseId": "cvis",
+  "lessonId": "cvis-05",
+  "short": true,
+  "type": "open",
+  "q": "<p>What does Foster's S-curve imply for an incumbent's R&D strategy?</p>",
+  "model": "<p>The S-curve plots performance against cumulative effort: slow progress at first, rapid once key problems are understood, then flattening near physical limits. At maturity each extra unit of R&D buys little, while an attacker on a new curve can overtake the incumbent. The rational move is therefore to jump to the next curve rather than push harder on the old one, as the Swiss watchmakers' race on precision against quartz shows.</p>",
+  "chapter": "c2",
+  "quote": "On the flat top, the rational move is to look for the next curve."
+ },
+ {
+  "id": "cvis-17-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-17",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is open innovation?</p>",
+  "model": "<p>Open innovation (Chesbrough) is the idea that firms can and should use external as well as internal ideas, and internal and external paths to market, instead of relying only on a closed, vertically integrated R&D lab. Inbound flows bring in ideas through licensing, partnerships and user communities; outbound flows take internal ideas to market through others. It works only with a clear core and absorptive capacity: LEGO outsourcing its creativity weakened it.</p>",
+  "chapter": "c6",
+  "quote": "Definition · Open innovation Henry Chesbrough's idea that firms can and should use external as well as internal ideas, and internal and external paths to market, instead of relying only on a closed, vertically integrated R&D lab."
+ },
+ {
+  "id": "cvis-16-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-16",
+  "short": true,
+  "type": "open",
+  "q": "<p>According to transaction cost logic, when should a firm bring an activity inside rather than contract for it?</p>",
+  "model": "<p>A transaction should be internalised when governing it through the market (searching, negotiating, enforcing contracts, risk of hold-up) costs more than governing it through hierarchy. These costs rise with asset specificity, uncertainty and frequency, because contracts are incomplete. Example: the Disney-Pixar contract became a zero-sum renegotiation with Pixar holding the alternatives, so Disney acquired Pixar.</p>",
+  "chapter": "c5",
+  "quote": "Transaction costs Definition · Transaction cost logic Bring a transaction inside the firm when governing it through the market (searching, negotiating, writing and enforcing contracts, risk of hold-up) costs more than governing it through hierarchy."
+ },
+ {
+  "id": "cvis-01-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-01",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is creative destruction, and what does it imply for incumbents?</p>",
+  "model": "<p>Creative destruction (Schumpeter) is the process by which new combinations displace old ones, creating winners and losers. The innovator earns an entrepreneurial profit that is only temporary because imitators follow. For incumbents it means past rents give no protection: they need deliberate renewal mechanisms such as R&D, corporate venturing and ambidexterity. Example: digital imaging destroyed Kodak's film profit pool.</p>",
+  "chapter": "c3",
+  "quote": "Creative destruction and the manager's lesson This logic is the seed of what Schumpeter later called creative destruction (Capitalism, Socialism and Democracy, 1942): new combinations displace the old ones, so innovation creates winners and losers."
+ },
+ {
+  "id": "cvis-01-s02",
+  "courseId": "cvis",
+  "lessonId": "cvis-01",
+  "short": true,
+  "type": "open",
+  "q": "<p>Define a technological paradigm and a technological trajectory (Dosi).</p>",
+  "model": "<p>A paradigm is a shared model and pattern of solution of selected technological problems, defining relevant problems, knowledge, heuristics and dimensions of progress. A trajectory is the cumulative 'normal' problem-solving activity within that paradigm. Because learning is path-dependent, firms excel along their trajectory but are blinded to alternatives when the paradigm shifts. Example: Moore's law is a trajectory within the microelectronics paradigm.</p>",
+  "chapter": "c6",
+  "quote": "Definition · Technological paradigm and trajectory A technological paradigm is a shared model and pattern of solution of selected technological problems, based on selected principles from natural science and selected material technologies."
+ },
+ {
+  "id": "cvis-04-s02",
+  "courseId": "cvis",
+  "lessonId": "cvis-04",
+  "short": true,
+  "type": "open",
+  "q": "<p>Describe the Abernathy-Utterback model of product and process innovation.</p>",
+  "model": "<p>In the fluid phase many designs compete and product innovation is highest. When a dominant design emerges (transitional phase), product innovation falls and process innovation peaks, as firms compete on how to make the product rather than on what it is. In the specific phase both are low: the industry is efficient but rigid, so an external discontinuity can restart the cycle.</p>",
+  "chapter": "c2",
+  "quote": "Product innovation starts highest in the fluid phase and falls, flattening low in the specific phase."
+ },
+ {
+  "id": "cvis-04-s03",
+  "courseId": "cvis",
+  "lessonId": "cvis-04",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is the chicken-and-egg problem of platforms and how is it solved?</p>",
+  "model": "<p>Nobody adopts a platform without complements, and nobody builds complements for a platform nobody uses. The solution is an incentive system run by an authority using both carrot and stick: rewarding complementors for joining while keeping the ability to discipline them. Atari's openness without control led to a flood of poor games and the 1983 bust; Nintendo's control protected quality but later repelled developers; Sony balanced both.</p>",
+  "chapter": "c5",
+  "quote": "In equilibrium there must be an authority which can use both the carrot (incentive) and the stick (punishment): the platform owner rewards complementors for joining and can exclude or discipline them."
+ },
+ {
+  "id": "cvis-05-s04",
+  "courseId": "cvis",
+  "lessonId": "cvis-05",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is a network externality and what does Metcalfe's law state?</p>",
+  "model": "<p>A network externality is the effect one user has on the value of a good for others: value rises as more people use it. Metcalfe's law states that a network's value grows with the square of its users, though value may grow more slowly (N log N) and depends on information quality. Past critical mass, adoption self-reinforces and markets tip towards a few winners, as WhatsApp's growth showed.</p>",
+  "chapter": "c5",
+  "quote": "Bob Metcalfe, co-creator of Ethernet at Xerox in 1974, gave this its most famous form: utility is a quadratic function of users, because each new user can interact with all existing ones."
+ },
+ {
+  "id": "cvis-06-s02",
+  "courseId": "cvis",
+  "lessonId": "cvis-06",
+  "short": true,
+  "type": "open",
+  "q": "<p>Distinguish value creation from value appropriation, using Kodak.</p>",
+  "model": "<p>Value creation is the benefit an innovation generates for users; value appropriation is the share the innovator captures as profit. A discontinuity can create huge value for customers while shifting appropriation to other links of the chain. Digital photography created enormous value, but the consumable disappeared and profits moved to electronics, software and networks, away from Kodak.</p>",
+  "chapter": "c3",
+  "quote": "Definition · Value creation vs appropriation Value creation is the benefit an innovation generates for users; value appropriation is the share the innovator captures as profit."
+ },
+ {
+  "id": "cvis-06-s03",
+  "courseId": "cvis",
+  "lessonId": "cvis-06",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is the cannibalization dilemma?</p>",
+  "model": "<p>It is an incumbent's reluctance to push a new product that destroys the profits of its existing one. Because the old business is large and profitable, the new one always looks too small and threatening, so it is under-resourced. At Kodak every digital picture was one that did not need film; the remedy is to accept cannibalization, since otherwise a rival will do it.</p>",
+  "chapter": "c5",
+  "quote": "The cannibalization dilemma: an incumbent's reluctance to push a product that destroys its existing profits; every digital picture was one that did not need Kodak film."
+ },
+ {
+  "id": "cvis-09-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-09",
+  "short": true,
+  "type": "open",
+  "q": "<p>Distinguish corporate development from corporate venturing.</p>",
+  "model": "<p>Both structure ambidexterity at the governance level. Corporate development 'makes' the future: a unit inside the company but structurally separated from the core, with its own functions and mindset, creates new businesses. Corporate venturing 'buys' it: the firm invests in start-ups, patents and people to foster innovation and diversify risk, then integrates what works. SNAM used both, with transition subsidiaries and stakes in hydrogen.</p>",
+  "chapter": "c7",
+  "quote": "Corporate venturing: buying the future Definition · Corporate venturing Investing in companies or businesses so that they can help foster innovation, diversifying the risk."
+ },
+ {
+  "id": "cvis-13-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-13",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is a ju-jitsu strategy? Give an example.</p>",
+  "model": "<p>Ju-jitsu means using the opponent's weight and strength to your advantage: focus on unoccupied niches, turn the competitor's strengths into weaknesses, avoid provoking the big gorillas, and create a dilemma for them. Red Bull entered via bars and clubs where Coke's breadth was useless and could not respond without negative leverage. Monster then used the same logic against Red Bull with a bigger can at the same price.</p>",
+  "chapter": "c8",
+  "quote": "Turn competitor strengths into weaknesses and vice versa."
+ },
+ {
+  "id": "cvis-13-s02",
+  "courseId": "cvis",
+  "lessonId": "cvis-13",
+  "short": true,
+  "type": "open",
+  "q": "<p>Why does an incumbent struggle to respond to an entrant in a small new segment?</p>",
+  "model": "<p>First, priority: when the core fight heats up, money and attention return to the core. Second, negative leverage: matching an entrant's promotion costs the incumbent on its whole base, the entrant only on its small share. So whatever it does, matching or ignoring, the incumbent loses something; without a protected separate unit, the core wins every resource battle. Coca-Cola versus Red Bull illustrates both.</p>",
+  "chapter": "c5",
+  "quote": "For Coke this is a massive negative leverage (the cost of a move multiplied by a much larger base) and a huge cost; for Monster it is just marketing."
+ },
+ {
+  "id": "cvis-14-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-14",
+  "short": true,
+  "type": "open",
+  "q": "<p>Why does consistency matter in a new entrant's business model? Use Tesla.</p>",
+  "model": "<p>A newcomer in a high-barrier industry cannot remove every barrier, so it chooses which ones a different business model can avoid. Its elements must reinforce each other: Tesla's direct sales work only because over-the-air updates and its own service model make dealers unnecessary. Consistency makes the model hard to copy piece by piece.</p>",
+  "chapter": "c4",
+  "quote": "Remember · Consistency of the business model \"You must have the consistency across the elements of the business model.\" Direct online sales work only if service and upgrades need no dealer; OTA removes that need."
+ },
+ {
+  "id": "cvis-03-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-03",
+  "short": true,
+  "type": "open",
+  "q": "<p>Compare make, ally and buy as ways to obtain innovation in pharma.</p>",
+  "model": "<p>Making (internal discovery) gives control and full rents but carries the whole risk of the funnel. Allying (licensing, milestone deals) gives more shots on goal for the same money but requires capability to evaluate partners and shares the rents. Buying gives immediate products and synergies but at market prices, often disrupting research. Merck leaned on making, Pfizer on buying.</p>",
+  "chapter": "c8",
+  "quote": "Alliances with milestones: more shots on goal (Vertex: 20 million up front, up to 350 million in milestones)."
+ },
+ {
+  "id": "cvis-18-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-18",
+  "short": true,
+  "type": "open",
+  "q": "<p>Distinguish direct and indirect network effects, and explain why the difference matters for monetisation.</p>",
+  "model": "<p>Direct network effects come from interactions among users, as in a messaging app; indirect ones come from complementors or third parties who value access to users, such as advertisers. Direct effects create utility but are weak for revenue on their own; indirect effects are the basis of a revenue model. WhatsApp had huge direct effects but no revenue model, which made its price hard to justify financially.</p>",
+  "chapter": "c6",
+  "quote": "Network effects Definition · Direct vs indirect network effects (slide, after Scott Shane, Technology Strategy) Direct network effects are network externalities that arise from direct interactions among users, as in a telephone network."
+ },
+ {
+  "id": "cvis-20-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-20",
+  "short": true,
+  "type": "open",
+  "q": "<p>What is technology reemergence?</p>",
+  "model": "<p>Technology reemergence (Raffaelli) is the resurgence of substantive, sustained demand for a legacy technology after a new dominant design has won. Demand first retrenches into a niche, then grows again across a community of firms with new entrants and renewed R&D. It happens by redefining the technology's meaning first and the market's boundaries second, as with Swiss mechanical watches after quartz.</p>",
+  "chapter": "c7",
+  "quote": "Retrenchment is survival and contraction in a niche for a few firms, exploiting latent demand heterogeneity."
+ },
+ {
+  "id": "cvis-fw-s01",
+  "courseId": "cvis",
+  "lessonId": "cvis-fw",
+  "short": true,
+  "type": "open",
+  "q": "<p>Distinguish competence-enhancing from competence-destroying discontinuities.</p>",
+  "model": "<p>A competence-enhancing discontinuity builds on incumbents' know-how and tends to reinforce them; a competence-destroying one makes that know-how obsolete and tends to favour entrants. The same technology can be enhancing for one firm and destroying for another. Only the second requires a structurally different organisation: videogame generations were enhancing, while digital imaging for Kodak and the energy transition for SNAM are destroying.</p>",
+  "chapter": "c3",
+  "quote": "A competence-destroying one makes that know-how obsolete and tends to favour entrants."
+ },
+ {
+  "id": "cvis-fw-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-fw",
+  "essay": true,
+  "type": "open",
+  "q": "<p>Comment on the statement: 'Companies do not die of starvation, they die of indigestion.'</p>",
+  "model": "<p><b>Thesis.</b> Firms rarely fail for lack of opportunities; they fail because they chase too many, lose focus on the core where they have an advantage and burn cash.</p><p><b>1. Focus and the core.</b> LEGO in 1993–2004 added segments without advantage, doubled SKUs, increased licensing and outsourced creativity: an activity-based plan answering external threats with internal activity. The result was complexity, delisting by retailers and a cash drain. The turnaround (manage for cash, then value, then growth) started by cutting back to the core brick.</p><p><b>2. Concentration of force.</b> Red Bull did the opposite: one product, one channel (on-premise), one target, all resources concentrated where Coke was weak. Its later risk is indigestion too: launching a cola or a price war would mean fighting the giants on their ground.</p><p><b>3. The limit of the statement.</b> Focus is not inertia. Kodak and Barnes & Noble focused on their core and were displaced by competence-destroying discontinuities. The answer is ambidexterity: work today's opportunity to the bone while a small, focused and protected part of the company explores the future (Horizon 3), integrated at the top.</p><p><b>Conclusion.</b> The statement is right about discipline and cash: cost cutting alone does not save a firm, but neither does doing everything. Growth must be selective, consistent with the firm's advantage and funded by a healthy core.</p>",
+  "chapter": "c8",
+  "quote": "Remember · Indigestion, not starvation Companies do not die of starvation, companies die of indigestion: they fail because they try to do too much."
+ },
+ {
+  "id": "cvis-06-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-06",
+  "essay": true,
+  "type": "open",
+  "q": "<p>'Incumbents often fail not because they cannot invent the new technology, but because the new technology invalidates the system that made them successful.' Discuss with at least two cases.</p>",
+  "model": "<p><b>Thesis.</b> Incumbent failure is mainly business-model and organisational inertia, not technological blindness.</p><p><b>1. Kodak.</b> Kodak invented the digital sensor and invested billions, yet failed. Digital eliminated the consumable at the heart of its razor-blade model (cannibalization dilemma), moved value appropriation to electronics and software, and required an architectural reconfiguration of the imaging chain. Its competences became core rigidities (Leonard-Barton), and managers read digital through the film mental model.</p><p><b>2. Barnes & Noble.</b> B&N had logistics, procurement and even remote-selling capabilities, but its online unit was separated mainly for tax reasons, held back by store bonuses and cannibalization fears, and never attacked Amazon's weak point (supply through Ingram). It sensed the change but did not reconfigure incentives and assets.</p><p><b>3. Disney.</b> Disney tried to make computer animation internally and failed like Kodak: the mainstream resisted a unit spending on what it did not understand, and tacit capabilities cannot be built by decree.</p><p><b>Remedies.</b> Accept cannibalization; build structurally separate units with their own model, integrated at the top (O'Reilly and Tushman); develop dynamic capabilities, especially reconfiguring; redeploy capabilities to new profit pools, as post-bankruptcy Kodak did.</p><p><b>Conclusion.</b> The statement holds: the threat is competence-destroying and architectural, so the response must be organisational, not only technological.</p>",
+  "chapter": "c5",
+  "quote": "The slide's summary sentence: incumbents often fail not because they cannot invent the new technology, but because the new technology invalidates the system that made them successful."
+ },
+ {
+  "id": "cvis-04-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-04",
+  "essay": true,
+  "type": "open",
+  "q": "<p>'In technology markets, the best technology wins.' Do you agree?</p>",
+  "model": "<p><b>Thesis.</b> No: markets select a dominant design that fits demand and the ecosystem, which is not necessarily the technically best.</p><p><b>1. Dominant designs and fit.</b> A dominant design bundles attributes accepted by users, complementors and stakeholders, often including the business model, and is visible only ex post. In Clark's terms, a radical innovation wins when its form fits the context of demand and supply: GM overtook Ford by fitting demand better.</p><p><b>2. Changing the dimension of competition.</b> In 2006 the Wii was technologically inferior to the PlayStation 3, yet won: Sony and Microsoft overshot what most customers needed on graphics and power, while Nintendo redefined performance as ease of use and social play and reached non-gamers. Disruption works the same way: a 'good enough' technology wins on cost or convenience.</p><p><b>3. Complements and adoption.</b> Platforms win with the richest library of complements and the right carrot-and-stick governance; Sony beat Nintendo with cheaper CD-ROMs and lower royalties. On the demand side, superior technology can still fall into the chasm if pragmatists do not get a whole product at the right price, as Tesla's Roadster versus Model 3 shows.</p><p><b>Conclusion.</b> Technology is necessary but not sufficient: winners combine fit with demand, complementors, business model and adoption strategy.</p>",
+  "chapter": "c1",
+  "quote": "It is not necessarily the technically best design, but the one the market accepts as the standard."
+ },
+ {
+  "id": "cvis-16-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-16",
+  "essay": true,
+  "type": "open",
+  "q": "<p>Make or buy the future? Discuss when an incumbent should acquire an innovator rather than build the capability internally, using Disney-Pixar and at least one other case.</p>",
+  "model": "<p><b>Thesis.</b> Buy when the capability is tacit and slow to build, contracts cannot govern the relationship, and the firm can integrate without destroying what it buys.</p><p><b>1. Why make fails.</b> Capabilities that are tacit, socially complex and path-dependent cannot be built quickly (time-compression diseconomies). Disney's internal digital animation failed like Kodak's digital unit, because the core resisted it.</p><p><b>2. Why contracts fail.</b> Transaction cost logic: with no alternative, high dependence and a partner with outside options, renewal became zero-sum and hold-up inevitable. Disney needed Pixar more than Pixar needed Disney.</p><p><b>3. The integration paradox.</b> More than 90% of large acquisitions fail, mainly for people reasons (ego, overconfidence) and culture clash. Pixar's culture was the asset, so Disney kept it separate, with its campus, incentives and Catmull leading both studios: ambidexterity applied to M&A. Strategic fit, execution and valuation must all hold; the premium is justified only by buyer-specific synergies.</p><p><b>4. Other cases.</b> Pfizer, a 'hunter', bought drugs and exploited them with marketing, but buying still requires internal science to evaluate targets (absorptive capacity). SNAM combined making (subsidiaries, incubation) and buying (stakes and partnerships).</p><p><b>Conclusion.</b> The real decision is not only make or buy, but buy and how to integrate.</p>",
+  "chapter": "c5",
+  "quote": "Exam angle · The integration paradox The reasons to buy (end hold-up, own the characters, get the culture) clash with the main risk: the culture is the asset, and a bureaucratic acquirer can destroy it, leaving \"the most expensive computers ever sold\"."
+ },
+ {
+  "id": "cvis-11-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-11",
+  "essay": true,
+  "type": "open",
+  "q": "<p>'Creating a separate unit for the new business is enough to make an incumbent ambidextrous.' Discuss.</p>",
+  "model": "<p><b>Thesis.</b> Separation is necessary but not sufficient: ambidexterity is a dynamic capability of senior management, not a structure.</p><p><b>1. Why separate.</b> Inside the core, a new business is starved by priority and killed by cannibalization fears and incentives tied to the old model. Structural separation gives it its own processes, metrics and culture (O'Reilly and Tushman).</p><p><b>2. Why it is not enough.</b> Barnes & Noble created barnesandnoble.com as a separate company, but it was not pushed, store managers' bonuses penalised it, and the core never reconfigured. Kodak's digital division lost its autonomy when merged back into consumer imaging. Separation without targeted integration, common-fate incentives and resource reallocation at the top is an empty architecture.</p><p><b>3. What is needed.</b> Strategic intent, a shared vision, a senior team that owns both loops, targeted links that let the explorer use the core's assets, and above all reconfiguring (Teece): sensing and seizing are easy, changing incentives before the market is there is hard. Agility adds clear leadership, project-based organisation and incentives for new ideas. SNAM combined separate transition units with an innovation committee and culture change.</p><p><b>Conclusion.</b> A separate unit is the starting point; ambidexterity lies in how the top integrates it and moves resources from old to new.</p>",
+  "chapter": "c8",
+  "quote": "Exam angle · The conclusion he stressed Capabilities are sticky; a separate unit alone is not enough; incumbents need dynamic capabilities (sensing, seizing, especially reconfiguring incentives and assets) and agility."
+ },
+ {
+  "id": "cvis-13-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-13",
+  "essay": true,
+  "type": "open",
+  "q": "<p>'A ju-jitsu strategy does not prevent competitors from using a similar one against you.' Discuss using Red Bull and Monster, and explain how a leader under attack should respond.</p>",
+  "model": "<p><b>Thesis.</b> Niche entry advantages are imitable; the lasting defence is a strong value proposition, not tactics or price.</p><p><b>1. Red Bull's ju-jitsu.</b> Red Bull avoided the big gorillas, concentrated force on bars and clubs where Coke's breadth was useless, and built a coherent mix (super premium price, sampling, student sales force, Austrian production as a scarcity story). Coke was trapped by priority and negative leverage.</p><p><b>2. Monster's ju-jitsu against Red Bull.</b> Monster attacked mass retail with a bigger can at the same price and a wide range, turning Red Bull's premium into a weakness: Red Bull could not follow without destroying its positioning. Imitation is always a threat to advantage.</p><p><b>3. How to respond.</b> Price wars are normally lose-lose. The leader should keep building its strengths (premium, brand, product and format innovation), enter adjacencies carefully, develop retail products once scale justifies it, use digital media, and possibly buy the challenger and keep it separate.</p><p><b>Conclusion.</b> Tactics win battles; value proposition, consumer trust and disciplined response win the long run. The same logic explains why incumbents (Coke, Sony with the Wii) struggle when the attack changes the rules.</p>",
+  "chapter": "c8",
+  "quote": "Ju-jitsu works both ways Adopting a ju-jitsu strategy does not prevent competitors from using a similar one against you, as Monster did to Red Bull."
+ },
+ {
+  "id": "cvis-18-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-18",
+  "essay": true,
+  "type": "open",
+  "q": "<p>'Facebook's acquisition of WhatsApp was strategically right but financially unjustified.' Discuss.</p>",
+  "model": "<p><b>Thesis.</b> The balanced verdict is 'it depends': the logic was power and control of a market Facebook had created, not a payback calculation.</p><p><b>1. Strategic logic.</b> In 2014 Facebook was losing teens and growing in markets with low value per user. WhatsApp was the fastest-growing challenger: buying it was aggressive and defensive at once, keeping it from Google and covering against substitution of Facebook's own offer. The price reflected fear, an insurance premium to close now.</p><p><b>2. Financial logic.</b> WhatsApp charged almost nothing, so no number in its accounts justified the price; the value was 100% expectation, like Tesla's. Payback tests show that implausible revenue per user would be needed, and privacy rules blocked combining user data.</p><p><b>3. Sustainability.</b> Network effects create advantage only with both direct and indirect effects (a B2B side that pays), switching costs and limited multi-homing. Five forces for messaging are unfavourable: low entry barriers, many substitutes, users with no switching costs.</p><p><b>Conclusion.</b> Strategically sound as market protection, financially a bet. Avoid black-and-white judgements: evaluate problem, motive, constraint, price, structure and verdict.</p>",
+  "chapter": "c8",
+  "quote": "It depends: strategically yes, financially not justified; sustainable advantage needs direct and indirect network effects (B2B), switching costs and limited multi-homing."
+ },
+ {
+  "id": "cvis-20-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-20",
+  "essay": true,
+  "type": "open",
+  "q": "<p>'A legacy technology that loses on function can win again on meaning.' Discuss with reference to the Swiss watch industry and the theory of technology cycles.</p>",
+  "model": "<p><b>Thesis.</b> Technology cycles are not always linear: after displacement, a legacy technology can reemerge if firms redefine its meaning and market.</p><p><b>1. The standard prediction.</b> Tushman and Anderson's cycle and the S-curve predict that, once a new dominant design wins, the old technology fades. The Swiss confirmed it at first: racing on precision against quartz only delayed decline, because they competed where quartz was unbeatable.</p><p><b>2. Redefining meaning.</b> Raffaelli shows a third path beyond retire and retreat. In phase one, firms recombined values (precision as mastery, plus craft and luxury), marked identity, distanced the crisis and bridged concepts. In phase two they narrowed the competitive set (mechanical, Swiss) and widened customers through enthusiasts and new regions. Meaning first, market second, R&D third.</p><p><b>3. Broader lessons.</b> A dominant market category can move the competitive boundary away from the new technology. Cognition can enable adaptation, not only cause inertia. Vacillation between old and new is a form of ambidexterity. Similarly, the Wii and Red Bull won by changing the dimension of value rather than performance.</p><p><b>Conclusion.</b> The statement holds under conditions: latent demand must survive, and the community must work deliberately on meaning before investing in innovation.</p>",
+  "chapter": "c7",
+  "quote": "Exam angle · The takeaway A legacy technology that loses on function can win again on meaning, if firms and their community redefine its values, competitive boundaries and customers, and then reinvest in the craft."
+ },
+ {
+  "id": "cvis-02-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-02",
+  "essay": true,
+  "type": "open",
+  "q": "<p>'With AI as a superinnovation, no incumbent is safe.' Discuss using the course frameworks.</p>",
+  "model": "<p><b>Thesis.</b> AI is a new paradigm that threatens incumbents in many industries, but those that renew deliberately can benefit from it.</p><p><b>1. A new paradigm.</b> Superinnovation is the convergence of computing power, data and algorithms. In Dosi's terms it changes problems, knowledge base, heuristics and dimensions of progress. Because learning is path-dependent, firms optimised on the old trajectory may need to start again; it reaches traditional sectors such as credit, mobility and operations.</p><p><b>2. Creative destruction and imitation.</b> Schumpeter and Aghion-Howitt predict temporary rents and displacement by the next innovator. In generative AI imitation is fast, so even pioneers must compete on cost, distribution, ecosystems and trust.</p><p><b>3. Why incumbents may still win.</b> Many own complementary assets (customers, data, distribution) that capture value when imitation is easy (Teece). Through ambidexterity, corporate venturing and partnerships they can explore while exploiting, provided they reconfigure incentives rather than read AI through their old business model, as Kodak did with digital.</p><p><b>Conclusion.</b> No incumbent is safe by default; safety comes from dynamic capabilities, not past rents. Draghi's diagnosis of Europe's innovation gap makes this renewal more urgent.</p>",
+  "chapter": "c7",
+  "quote": "Show it reaches traditional sectors (credit with Ant Group, mobility with Waymo, operations with digital twins), so no incumbent is safe."
+ },
+ {
+  "id": "cvis-17-e01",
+  "courseId": "cvis",
+  "lessonId": "cvis-17",
+  "essay": true,
+  "type": "open",
+  "q": "<p>'Cost saving alone does not save a company.' Discuss with reference to LEGO's crisis and turnaround.</p>",
+  "model": "<p><b>Thesis.</b> A turnaround needs a focused plan matched to its phase; cost cutting is one tool of the first phase, not a strategy.</p><p><b>1. Origins of the crisis.</b> Years of high profits with little competition raised costs and dulled innovation. When demographics, electronics and low-cost rivals changed the market, LEGO reacted with unfocused activity: new segments without advantage, exploding SKUs and licensing.</p><p><b>2. Why the fix failed.</b> The 1999–2004 plan cut managers and costs but added extreme job rotation without accountability, more licensing and outsourced creativity. It was internally focused, ignored retailers' profit per shelf inch and the cash drain, and did not return to the core brick.</p><p><b>3. What worked.</b> Knudstorp's sequence: manage for cash (fewer SKUs, less inventory, divest non-core, command and control), then for value (planning, capabilities, three or four priorities), then for growth (invest and innovate again, a coaching leader). Each stage needs a different leadership style; cash is the blood.</p><p><b>Conclusion.</b> Cost savings buy time; focus on the core, consistency between internal and external actions, and a culture that solves problems restore growth, echoing 'companies die of indigestion, not starvation'.</p>",
+  "chapter": "c4",
+  "quote": "The slide contrasts LEGO's activity-based plan, internally focused to cope with external challenges, with a clear focus plan consistent between internal and external actions, which evolves over time."
+ }
+]
